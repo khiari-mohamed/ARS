@@ -50,7 +50,7 @@
     "imap": "^0.8.19",
     "ioredis": "^6.0.0",
     "jspdf": "^3.0.2",
-    "mailparser": "^3.9.13",
+    "mailparser": "^3.15.12",
     "multer": "^2.0.0",
     "nodemailer": "^7.0.5",
     "passport": "^0.7.0",
